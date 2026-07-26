@@ -1,0 +1,135 @@
+name: "🐉🔥 Draghetta breathed on something"
+description: "Post-mortem for an incident, outage, or fire (literal or metaphorical). Blameless. We learn, we hug, we refill the millet bowl."
+title: "[incident] "
+labels: ["draghetta-fire", "needs-millet"]
+assignees: []
+
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Mamma mia. 🔥🐉 Something caught fire.
+
+        This is a **blameless post-mortem**. Draghetta didn't mean to. She was debugging by breathing on the bug until it stopped moving, and, well, things escalated.
+
+        > Rule: we describe what happened, what we learned, and what we change. **No blame.** Nobody was pecked.
+
+  - type: input
+    id: when
+    attributes:
+      label: "🕰️ When did Draghetta breathe? (ISO timestamp, UTC)"
+      description: "Approximate is fine. Draghetta doesn't wear a watch."
+      placeholder: "2026-07-26T14:32:00Z"
+    validations:
+      required: true
+
+  - type: input
+    id: detected
+    attributes:
+      label: "🚨 Detected at (when did we notice?)"
+      description: "How did we find out? Alert? User? Tesi squawking?"
+      placeholder: "2026-07-26T14:35:00Z — Tesi noticed the perch was warm"
+    validations:
+      required: true
+
+  - type: dropdown
+    id: severity
+    attributes:
+      label: "🌡️ Severity"
+      options:
+        - "SEV-1 — YC-blocker, whole nest evacuated"
+        - "SEV-2 — Mummy paused her code review"
+        - "SEV-3 — Babbo spilled his espresso"
+        - "SEV-4 — Topo missed one note"
+        - "SEV-5 — Tesi noticed but didn't squawk"
+    validations:
+      required: true
+
+  - type: textarea
+    id: summary
+    attributes:
+      label: "📜 Summary (one paragraph, plain italiano ok)"
+      description: "What happened? Who was affected? For how long?"
+      placeholder: "The login endpoint returned 500 for 8 minutes because Draghetta breathed on the JWT signing key."
+    validations:
+      required: true
+
+  - type: textarea
+    id: timeline
+    attributes:
+      label: "🎼 Timeline (Topo's opera in acts)"
+      description: "Timestamped events. Detection, response, mitigation, resolution."
+      placeholder: |
+        - 14:32 UTC — Draghetta hiccups near the auth service
+        - 14:35 UTC — Tesi squawks; on-call paged
+        - 14:38 UTC — Mummy tosses her salad, opens laptop
+        - 14:41 UTC — Rolled back to previous SHA
+        - 14:43 UTC — Green. Espresso restored.
+    validations:
+      required: true
+
+  - type: textarea
+    id: impact
+    attributes:
+      label: "💥 Impact (who felt the heat?)"
+      description: "Users affected, requests failed, revenue impact, morale impact."
+      placeholder: "~120 users saw a 500. 0 data loss. Babbo's espresso got cold."
+    validations:
+      required: true
+
+  - type: textarea
+    id: root-cause
+    attributes:
+      label: "🔬 Root cause (technical, not blame)"
+      description: "What actually broke? Draghetta was the trigger, not the cause."
+      placeholder: "The JWT signing key was rotated but the cache wasn't invalidated. Draghetta's breath just heated the cache enough to reveal it."
+    validations:
+      required: true
+
+  - type: textarea
+    id: what-went-well
+    attributes:
+      label: "🌟 What went well"
+      description: "Bravi! Celebrate the good."
+      placeholder: |
+        - Alerting fired in 3 minutes
+        - Rollback worked first try
+        - Tesi's squawk was loud and clear
+    validations:
+      required: true
+
+  - type: textarea
+    id: what-went-badly
+    attributes:
+      label: "🐭 What went badly (Topo hit a wrong note)"
+      description: "Honest. Blameless."
+      placeholder: |
+        - No dashboard for JWT cache freshness
+        - Runbook didn't mention the cache
+        - On-call was mid-espresso
+    validations:
+      required: true
+
+  - type: textarea
+    id: action-items
+    attributes:
+      label: "✅ Action items (with owners and dates)"
+      description: "Concrete follow-ups. File separate issues too."
+      placeholder: |
+        - [ ] Add JWT cache freshness metric — @mummy — 2026-08-01
+        - [ ] Update auth runbook — @babbo — 2026-07-30
+        - [ ] Teach Draghetta to breathe elsewhere — @tesi — ongoing
+    validations:
+      required: true
+
+  - type: checkboxes
+    id: blameless
+    attributes:
+      label: "🤝 Blameless post-mortem confirmation"
+      options:
+        - label: "This document names no individuals as at fault"
+          required: true
+        - label: "Draghetta has been hugged"
+          required: true
+        - label: "Someone has refilled the millet bowl"
+          required: false

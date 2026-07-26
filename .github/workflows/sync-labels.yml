@@ -1,0 +1,38 @@
+name: 🦜 Sync Tesi Labels
+
+# Syncs labels.yml → repo labels whenever the manifest changes on main.
+# Uses micnncim/action-label-syncer (MIT). prune: true means labels not in
+# labels.yml will be deleted — che carino, tidy nest.
+
+on:
+  push:
+    branches:
+      - main
+    paths:
+      - "labels.yml"
+      - ".github/workflows/sync-labels.yml"
+  workflow_dispatch: {} # ciao Mamma, run me manually anytime
+
+permissions:
+  issues: write        # to create / update / delete labels
+  contents: read       # to read labels.yml
+
+jobs:
+  sync:
+    name: Sync labels (mamma-approved 🦒)
+    runs-on: ubuntu-latest
+    steps:
+      - name: 🪺 Checkout the nest
+        uses: actions/checkout@v4
+
+      - name: 🦜 Sync labels from labels.yml
+        uses: micnncim/action-label-syncer@v1.3.0
+        with:
+          manifest: labels.yml
+          prune: true # basta with stale labels
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: 🎉 Chirp on success
+        if: success()
+        run: echo "Bravo! Labels synced. Mummy would be proud. 🦒🦜"

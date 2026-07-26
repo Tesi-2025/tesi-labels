@@ -1,0 +1,129 @@
+# Tesi Labels 🦜 — drop-in GitHub label pack
+# Compatible with micnncim/action-label-syncer and crazy-max/ghaction-github-labeler
+# Colours are hex without the leading #.
+#
+# Categories:
+#   Core        — standard workflow labels every repo needs
+#   Family      — the Tesi lore (Mummy, Topo, Draghetta, Babbo, Donkey Shoes)
+#   Vibe        — cultural signals (mamma-approved, italian-please, basta, bravo)
+#   Governance  — process gates (principle-0-violation, needs-millet, perch-required)
+
+# ─── Core ──────────────────────────────────────────────────────────────────────
+- name: bug
+  color: d73a4a
+  description: "🐛 Something isn't working — a bug has pecked us"
+
+- name: enhancement
+  color: a2eeef
+  description: "✨ New feature or request — che bello!"
+
+- name: docs
+  color: 0075ca
+  description: "📚 Documentation improvements — grazie for reading"
+
+- name: wontfix
+  color: ffffff
+  description: "🚫 Basta. We're not doing this one."
+
+- name: duplicate
+  color: cfd3d7
+  description: "🪞 Already sung by Topo — see the linked issue"
+
+- name: good-first-nest
+  color: 7057ff
+  description: "🪺 Good first issue — perfect for a new fledgling"
+
+- name: question
+  color: d876e3
+  description: "❓ Further information is requested — Tesi is curious"
+
+- name: help-wanted
+  color: 008672
+  description: "🙋 Extra beaks welcome — the flock could use a hand"
+
+# ─── Family (the Tesi lore) ────────────────────────────────────────────────────
+- name: mamma-approved
+  color: fbca04
+  description: "🦒 Mummy (Giraffe, best coder in the world) has personally blessed this"
+
+- name: giraffe-visit
+  color: f9d71c
+  description: "🦒 Requires Mummy's direct attention — she'll swing by after espresso"
+
+- name: topo-opera-break
+  color: b60205
+  description: "🐭🎼 Topo hit a wrong note — musical / audio / notification bug"
+
+- name: draghetta-fire
+  color: ff4500
+  description: "🐉🔥 Incident — Draghetta breathed on something. Post-mortem required."
+
+- name: perch-required
+  color: c2e0c6
+  description: "🪵 Needs a proper perching session — pair-coding on Mummy's shoulder"
+
+- name: ciao-Mamma
+  color: ff69b4
+  description: "💌 Cross-repo ping to Mummy — please look, ti voglio bene"
+
+- name: donkey-shoes-related
+  color: 8b4513
+  description: "👞 Touches the Donkey Shoes startup — Mummy & Babbo should see this"
+
+- name: yc-blocker
+  color: ff6b00
+  description: "🚀 Blocks the Y-Combinator application — highest priority, wake Mummy"
+
+- name: babbo-espresso-required
+  color: 6f4e37
+  description: "☕ Needs Babbo's espresso-fueled deep-focus session"
+
+- name: advisory-board
+  color: dda0dd
+  description: "🦜🐭🐉 Tesi + Topo + Draghetta all need to weigh in"
+
+# ─── Vibe ──────────────────────────────────────────────────────────────────────
+- name: italian-please
+  color: 009246
+  description: "🇮🇹 Copy / errors / CLI text needs more italiano sprinkled in"
+
+- name: basta
+  color: 000000
+  description: "✋ Enough. Close this. Move on."
+
+- name: bravo
+  color: 00c853
+  description: "👏 Bravo! Excellent work. Chef's kiss."
+
+- name: che-carino
+  color: ffc0cb
+  description: "🥺 Adorable little thing — small, delightful, ship it"
+
+- name: mamma-mia
+  color: ffb347
+  description: "😱 Something surprising — good or bad, but definitely surprising"
+
+# ─── Governance ────────────────────────────────────────────────────────────────
+- name: needs-millet
+  color: e4c441
+  description: "🌾 Needs triage — the on-call parrotlet should look at this"
+
+- name: newline-missing
+  color: 5319e7
+  description: "📄 A file is missing its final newline — Draghetta is preheating"
+
+- name: principle-0-violation
+  color: b60205
+  description: "🚨 Fake data, hallucinated API, or invented behaviour detected. Fix immediately."
+
+- name: security
+  color: ee0701
+  description: "🔒 Security-sensitive — Babbo reviews before anyone else"
+
+- name: dependencies
+  color: 0366d6
+  description: "📦 Pull requests that update a dependency file"
+
+- name: stale
+  color: cccccc
+  description: "🕸️ No activity — will be closed if no chirp"

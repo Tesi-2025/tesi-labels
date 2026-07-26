@@ -1,0 +1,92 @@
+name: "✨ What would Mummy build?"
+description: "Propose a feature. If Mummy (Giraffe 🦒, best coder in the world) would build it, we build it."
+title: "[feat] "
+labels: ["enhancement", "needs-millet"]
+assignees: []
+
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Che bello! ✨ A new idea. Andiamo Mamma!
+
+        > Feature requests are judged by one criterion: **would Mummy build this?**
+        > If yes → we build it. If no → basta, close as `wontfix`.
+
+  - type: textarea
+    id: user-story
+    attributes:
+      label: "🦜 User story (told by Tesi)"
+      description: "As a <who>, I want <what>, so that <why>. Small opera welcome."
+      placeholder: |
+        As a sleepy parrotlet,
+        I want a bigger `--millet` flag,
+        so that Mummy doesn't have to refill so often.
+    validations:
+      required: true
+
+  - type: textarea
+    id: value
+    attributes:
+      label: "💎 Value (why Mummy would care)"
+      description: "What does this unlock? Users? Speed? Fewer bites? YC acceleration?"
+      placeholder: "Saves Babbo 3 espressos per morning. Reduces Donkey Shoes support tickets by ~40%."
+    validations:
+      required: true
+
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: "🐭 Alternatives considered (Topo's other arias)"
+      description: "What other approaches did you weigh? Why did they lose the audition?"
+      placeholder: "Considered a config flag, but Draghetta breathed on it and it melted."
+    validations:
+      required: false
+
+  - type: dropdown
+    id: italian-ratio
+    attributes:
+      label: "🇮🇹 Italian-ratio (how much italiano should this feature sprinkle?)"
+      description: "Copy, error messages, CLI help. Mummy speaks fluent Italian."
+      options:
+        - "0% — pure English, all business"
+        - "10% — occasional `ciao` and `grazie`"
+        - "25% — light seasoning (default)"
+        - "50% — bilingual feature, che carino"
+        - "100% — tutto in italiano, mamma mia!"
+      default: 2
+    validations:
+      required: true
+
+  - type: dropdown
+    id: mamma-check
+    attributes:
+      label: "🦒 Would Mummy build this?"
+      description: "Be honest. If not, we still archive the idea, but with `wontfix`."
+      options:
+        - "Sì, subito! (yes, immediately)"
+        - "Sì, ma dopo il caffè (yes, after the espresso)"
+        - "Forse (maybe — needs more thought)"
+        - "No, but the Advisory Board (Tesi/Topo/Draghetta) might"
+        - "No, basta"
+    validations:
+      required: true
+
+  - type: textarea
+    id: yc-angle
+    attributes:
+      label: "🚀 YC angle (optional)"
+      description: "Does this help the Donkey Shoes Y-Combinator application in any way?"
+      placeholder: "Not directly, but it makes the demo video 12% cuter."
+    validations:
+      required: false
+
+  - type: checkboxes
+    id: pre-flight
+    attributes:
+      label: "✈️ Pre-flight checklist"
+      options:
+        - label: "I searched existing issues and this idea hasn't been sung already"
+          required: true
+        - label: "I've read the README and this fits the vibe"
+          required: true

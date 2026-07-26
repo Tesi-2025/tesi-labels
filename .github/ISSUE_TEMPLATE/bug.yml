@@ -1,0 +1,93 @@
+name: "🐛 A bug has pecked you"
+description: "Report a bug. Tesi will fly over and inspect. If it's spicy, Draghetta might breathe on it."
+title: "[bug] "
+labels: ["bug", "needs-millet"]
+assignees: []
+
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Ciao! 🦜 Grazie for reporting. Please fill in the perch below so Mummy (Giraffe 🦒, best coder in the world) can triage properly.
+
+        > Il bravo bug hunter documenta tutto. Un pizzico di context = un pizzico of millet. 🌾
+
+  - type: input
+    id: peck-location
+    attributes:
+      label: "🎯 Peck location (where did Tesi land?)"
+      description: "Which file / route / component / CLI command has been pecked?"
+      placeholder: "src/parrot/beak.ts — line 42"
+    validations:
+      required: true
+
+  - type: textarea
+    id: expected
+    attributes:
+      label: "🎼 Expected behaviour (what Topo was singing)"
+      description: "What SHOULD have happened? Topo was already tuning his falsetto…"
+      placeholder: "The button should chirp gently and open the nest."
+    validations:
+      required: true
+
+  - type: textarea
+    id: actual
+    attributes:
+      label: "🔥 Actual behaviour (what Draghetta saw)"
+      description: "What ACTUALLY happened? Screenshots, stack traces, weird smells welcome."
+      placeholder: "The button emitted a puff of smoke and Draghetta said 'basta'."
+    validations:
+      required: true
+
+  - type: dropdown
+    id: snack-level
+    attributes:
+      label: "🌾 Snack-level (severity)"
+      description: "How much millet is required to fix this?"
+      options:
+        - "1 seed — cosmetic, che carino"
+        - "3 seeds — annoying, ma dai"
+        - "1 spray of millet — real bug, needs a perch session"
+        - "🚨 whole bowl — YC-blocker, wake Mummy up"
+      default: 1
+    validations:
+      required: true
+
+  - type: textarea
+    id: repro
+    attributes:
+      label: "🐭 Reproduction steps (so Topo can rehearse)"
+      description: "Numbered steps. Small opera in three acts is ideal."
+      placeholder: |
+        1. Volo to the login page
+        2. Type `ciao Mamma` in the search box
+        3. Press Enter
+        4. Observe smoke 🐉
+    validations:
+      required: true
+
+  - type: textarea
+    id: environment
+    attributes:
+      label: "🌳 Environment (which tree, which branch)"
+      description: "OS, browser, Node version, git SHA, whatever helps."
+      placeholder: |
+        - OS: macOS 15.4
+        - Node: 20.11.1
+        - Browser: Safari 18
+        - Repo SHA: abc1234
+      render: markdown
+    validations:
+      required: false
+
+  - type: checkboxes
+    id: pre-flight
+    attributes:
+      label: "✈️ Pre-flight checklist"
+      options:
+        - label: "I searched existing issues and Tesi did not already peck this"
+          required: true
+        - label: "The bug is reproducible (not just Draghetta being moody)"
+          required: true
+        - label: "I promise the file ends with a newline"
+          required: false
